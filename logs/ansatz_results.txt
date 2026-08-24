@@ -1,0 +1,2 @@
+embedded: trained L4=3.5640e-05  K 5-7 mean 5.42  ansatz L4=3.9904e-05  ratio=1.1196x  (a,b,c)=(0.9113, -0.0459, 1.7711)
+no-embed: trained L4=3.5583e-05  K 5-7 mean 5.46  ansatz L4=4.0189e-05  ratio=1.1295x  (a,b,c)=(0.9089, -0.0459, 1.7787)

@@ -1,0 +1,56 @@
+tau=0.02 seed 0: ratio=1.162 K=5.65 changed=0.15
+tau=0.02 seed 1: ratio=1.185 K=5.68 changed=0.18
+tau=0.02 seed 2: ratio=1.150 K=5.55 changed=0.07
+tau=0.02 seed 3: ratio=1.154 K=5.54 changed=0.09
+tau=0.02 seed 4: ratio=1.182 K=5.59 changed=0.15
+tau=0.02 seed 5: ratio=1.175 K=5.63 changed=0.19
+tau=0.02 seed 6: ratio=1.154 K=5.56 changed=0.19
+tau=0.02 seed 7: ratio=1.143 K=5.54 changed=0.11
+tau=0.02 seed 8: ratio=1.155 K=5.58 changed=0.12
+tau=0.02 seed 9: ratio=1.150 K=5.49 changed=0.06
+== tau=0.02: ratio 1.161 +- 0.014  K 5.58  changed 0.13
+tau=0.05 seed 0: ratio=1.129 K=5.49 changed=0.00
+tau=0.05 seed 1: ratio=1.141 K=5.47 changed=0.00
+tau=0.05 seed 2: ratio=1.134 K=5.47 changed=0.00
+tau=0.05 seed 3: ratio=1.133 K=5.44 changed=0.00
+tau=0.05 seed 4: ratio=1.152 K=5.42 changed=0.00
+tau=0.05 seed 5: ratio=1.136 K=5.42 changed=0.00
+tau=0.05 seed 6: ratio=1.117 K=5.36 changed=0.00
+tau=0.05 seed 7: ratio=1.121 K=5.42 changed=0.00
+tau=0.05 seed 8: ratio=1.119 K=5.45 changed=0.00
+tau=0.05 seed 9: ratio=1.145 K=5.42 changed=0.00
+== tau=0.05: ratio 1.133 +- 0.011  K 5.44  changed 0.00
+tau=0.1 seed 0: ratio=1.106 K=5.30 changed=0.16
+tau=0.1 seed 1: ratio=1.113 K=5.30 changed=0.13
+tau=0.1 seed 2: ratio=1.116 K=5.34 changed=0.12
+tau=0.1 seed 3: ratio=1.115 K=5.32 changed=0.10
+tau=0.1 seed 4: ratio=1.125 K=5.29 changed=0.12
+tau=0.1 seed 5: ratio=1.121 K=5.34 changed=0.08
+tau=0.1 seed 6: ratio=1.112 K=5.32 changed=0.04
+tau=0.1 seed 7: ratio=1.102 K=5.30 changed=0.11
+tau=0.1 seed 8: ratio=1.098 K=5.30 changed=0.14
+tau=0.1 seed 9: ratio=1.124 K=5.29 changed=0.13
+== tau=0.1: ratio 1.113 +- 0.009  K 5.31  changed 0.11
+tau=0.15 seed 0: ratio=1.094 K=5.22 changed=0.21
+tau=0.15 seed 1: ratio=1.108 K=5.27 changed=0.16
+tau=0.15 seed 2: ratio=1.110 K=5.32 changed=0.14
+tau=0.15 seed 3: ratio=1.111 K=5.30 changed=0.12
+tau=0.15 seed 4: ratio=1.119 K=5.26 changed=0.14
+tau=0.15 seed 5: ratio=1.108 K=5.28 changed=0.14
+tau=0.15 seed 6: ratio=1.110 K=5.31 changed=0.05
+tau=0.15 seed 7: ratio=1.096 K=5.27 changed=0.14
+tau=0.15 seed 8: ratio=1.099 K=5.29 changed=0.14
+tau=0.15 seed 9: ratio=1.124 K=5.29 changed=0.13
+== tau=0.15: ratio 1.108 +- 0.009  K 5.28  changed 0.14
+tau=0.2 seed 0: ratio=1.085 K=5.16 changed=0.26
+tau=0.2 seed 1: ratio=1.107 K=5.21 changed=0.22
+tau=0.2 seed 2: ratio=1.108 K=5.26 changed=0.19
+tau=0.2 seed 3: ratio=1.108 K=5.27 changed=0.15
+tau=0.2 seed 4: ratio=1.114 K=5.23 changed=0.16
+tau=0.2 seed 5: ratio=1.101 K=5.24 changed=0.17
+tau=0.2 seed 6: ratio=1.105 K=5.27 changed=0.09
+tau=0.2 seed 7: ratio=1.096 K=5.26 changed=0.15
+tau=0.2 seed 8: ratio=1.096 K=5.24 changed=0.18
+tau=0.2 seed 9: ratio=1.121 K=5.27 changed=0.15
+== tau=0.2: ratio 1.104 +- 0.010  K 5.24  changed 0.17
+saved -> data/ansatz_threshold_sweep.json

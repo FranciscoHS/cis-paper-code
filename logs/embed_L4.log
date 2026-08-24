@@ -1,0 +1,28 @@
+device: cuda
+W_E gram off-diagonal: mean|.|=0.0255 max|.|=0.1219  (1/sqrt(d)=0.0316)
+training L4 [axis-aligned], 100000 steps...
+  step  10000/100000  L4 = 3.7006e-05
+  step  20000/100000  L4 = 3.6812e-05
+  step  30000/100000  L4 = 3.6440e-05
+  step  40000/100000  L4 = 3.6218e-05
+  step  50000/100000  L4 = 3.6028e-05
+  step  60000/100000  L4 = 3.5845e-05
+  step  70000/100000  L4 = 3.5669e-05
+  step  80000/100000  L4 = 3.5479e-05
+  step  90000/100000  L4 = 3.5381e-05
+  step 100000/100000  L4 = 3.5346e-05
+training L4 [embedded d=1000], 100000 steps...
+  step  10000/100000  L4 = 3.8464e-05
+  step  20000/100000  L4 = 3.8539e-05
+  step  30000/100000  L4 = 3.8327e-05
+  step  40000/100000  L4 = 3.7712e-05
+  step  50000/100000  L4 = 3.7213e-05
+  step  60000/100000  L4 = 3.6648e-05
+  step  70000/100000  L4 = 3.6034e-05
+  step  80000/100000  L4 = 3.5687e-05
+  step  90000/100000  L4 = 3.5391e-05
+  step 100000/100000  L4 = 3.5303e-05
+baseline  per-feature MSE: mean=2.1807e-02 max=2.3424e-02
+embedded  per-feature MSE: mean=2.2009e-02 max=2.4086e-02
+saved -> data/embedding_check_L4_100000steps.npz
+saved -> figures/embedding_check_L4_100000steps.png

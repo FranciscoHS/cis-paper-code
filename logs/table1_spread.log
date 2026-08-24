@@ -1,0 +1,15 @@
+seed 0: pinv_swap=1.143  scalars_pinv=1.129  free_pinv=1.045  scalars_dec=1.059
+seed 1: pinv_swap=1.142  scalars_pinv=1.141  free_pinv=1.041  scalars_dec=1.060
+seed 2: pinv_swap=1.144  scalars_pinv=1.134  free_pinv=1.049  scalars_dec=1.054
+seed 3: pinv_swap=1.145  scalars_pinv=1.133  free_pinv=1.047  scalars_dec=1.052
+seed 4: pinv_swap=1.144  scalars_pinv=1.152  free_pinv=1.047  scalars_dec=1.058
+seed 5: pinv_swap=1.143  scalars_pinv=1.136  free_pinv=1.045  scalars_dec=1.055
+seed 6: pinv_swap=1.146  scalars_pinv=1.117  free_pinv=1.048  scalars_dec=1.041
+seed 7: pinv_swap=1.144  scalars_pinv=1.121  free_pinv=1.046  scalars_dec=1.046
+seed 8: pinv_swap=1.142  scalars_pinv=1.119  free_pinv=1.045  scalars_dec=1.050
+seed 9: pinv_swap=1.145  scalars_pinv=1.145  free_pinv=1.045  scalars_dec=1.055
+pinv_swap: mean 1.144  std 0.001
+scalars_pinv: mean 1.133  std 0.011
+free_pinv: mean 1.046  std 0.002
+scalars_dec: mean 1.053  std 0.006
+saved -> data/table1_seed_spread.json

@@ -1,0 +1,52 @@
+device: cuda
+fixed embedding W_E (100, 1000) (seed 12345), shared across all seeds
+=== loss exponent 1.0 (10 seeds) ===
+  exp=1.0  step  20000/100000  L1.0 = 5.0183e-03
+  exp=1.0  step  40000/100000  L1.0 = 5.0035e-03
+  exp=1.0  step  60000/100000  L1.0 = 5.0074e-03
+  exp=1.0  step  80000/100000  L1.0 = 4.9918e-03
+  exp=1.0  step 100000/100000  L1.0 = 4.9481e-03
+  per-feature MSE mean=3.3069e-01  CV per seed: mean=0.103 std=0.000
+=== loss exponent 2.0 (10 seeds) ===
+  exp=2.0  step  20000/100000  L2.0 = 1.6588e-03
+  exp=2.0  step  40000/100000  L2.0 = 1.6563e-03
+  exp=2.0  step  60000/100000  L2.0 = 1.6559e-03
+  exp=2.0  step  80000/100000  L2.0 = 1.6635e-03
+  exp=2.0  step 100000/100000  L2.0 = 1.6697e-03
+  per-feature MSE mean=1.5937e-01  CV per seed: mean=0.999 std=0.000
+=== loss exponent 2.5 (10 seeds) ===
+  exp=2.5  step  20000/100000  L2.5 = 6.5641e-04
+  exp=2.5  step  40000/100000  L2.5 = 6.5187e-04
+  exp=2.5  step  60000/100000  L2.5 = 6.5442e-04
+  exp=2.5  step  80000/100000  L2.5 = 6.4643e-04
+  exp=2.5  step 100000/100000  L2.5 = 6.4902e-04
+  per-feature MSE mean=4.7819e-02  CV per seed: mean=0.028 std=0.002
+=== loss exponent 3.0 (10 seeds) ===
+  exp=3.0  step  20000/100000  L3.0 = 2.4247e-04
+  exp=3.0  step  40000/100000  L3.0 = 2.4121e-04
+  exp=3.0  step  60000/100000  L3.0 = 2.4115e-04
+  exp=3.0  step  80000/100000  L3.0 = 2.3786e-04
+  exp=3.0  step 100000/100000  L3.0 = 2.3921e-04
+  per-feature MSE mean=3.2966e-02  CV per seed: mean=0.029 std=0.002
+=== loss exponent 4.0 (10 seeds) ===
+  exp=4.0  step  20000/100000  L4.0 = 3.6251e-05
+  exp=4.0  step  40000/100000  L4.0 = 3.6236e-05
+  exp=4.0  step  60000/100000  L4.0 = 3.6115e-05
+  exp=4.0  step  80000/100000  L4.0 = 3.5812e-05
+  exp=4.0  step 100000/100000  L4.0 = 3.5627e-05
+  per-feature MSE mean=2.1847e-02  CV per seed: mean=0.031 std=0.002
+=== loss exponent 6.0 (10 seeds) ===
+  exp=6.0  step  20000/100000  L6.0 = 1.3606e-06
+  exp=6.0  step  40000/100000  L6.0 = 1.3822e-06
+  exp=6.0  step  60000/100000  L6.0 = 1.3644e-06
+  exp=6.0  step  80000/100000  L6.0 = 1.3083e-06
+  exp=6.0  step 100000/100000  L6.0 = 1.2746e-06
+  per-feature MSE mean=1.4091e-02  CV per seed: mean=0.036 std=0.002
+=== loss exponent 8.0 (10 seeds) ===
+  exp=8.0  step  20000/100000  L8.0 = 1.1198e-07
+  exp=8.0  step  40000/100000  L8.0 = 1.1153e-07
+  exp=8.0  step  60000/100000  L8.0 = 1.1492e-07
+  exp=8.0  step  80000/100000  L8.0 = 9.9225e-08
+  exp=8.0  step 100000/100000  L8.0 = 9.7608e-08
+  per-feature MSE mean=1.1436e-02  CV per seed: mean=0.046 std=0.004
+saved -> data/seed_experiments_embedded.npz
