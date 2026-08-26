@@ -13,6 +13,7 @@ cell, the mean and per-feature losses and a uniformity check.
 
   python fit_linear_ref.py
 """
+import argparse
 import json
 from pathlib import Path
 
@@ -50,13 +51,27 @@ def fit_cell(p, k):
 
 
 def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--p", type=float, nargs="+", default=P_LIST)
+    ap.add_argument("--n-list", type=int, nargs="+", default=N_LIST)
+    args = ap.parse_args()
     print(f"device: {DEVICE}")
-    results = {"meta": {"F": F, "p_list": P_LIST, "n_list": N_LIST,
-                        "steps": STEPS, "rank": "floor(N/2)",
-                        "note": "best rank-floor(N/2) linear map per cell, "
-                                "fit under mean elementwise L4"}}
-    for p in P_LIST:
-        for n in N_LIST:
+    results = {}
+    if OUT.exists():
+        results = json.loads(OUT.read_text())
+        done = [k for k in results if k != "meta"]
+        print(f"resuming: {len(done)} cells already in {OUT}")
+    meta = results.get("meta", {"F": F, "steps": STEPS, "rank": "floor(N/2)",
+                               "note": "best rank-floor(N/2) linear map per "
+                                       "cell, fit under mean elementwise L4"})
+    meta["p_list"] = sorted(set(meta.get("p_list", [])) | set(args.p))
+    meta["n_list"] = sorted(set(meta.get("n_list", [])) | set(args.n_list),
+                            reverse=True)
+    results["meta"] = meta
+    for p in args.p:
+        for n in args.n_list:
+            if f"p{p:g}_N{n}" in results:
+                continue
             k = n // 2
             pf = fit_cell(p, k)
             cv = float(pf.std() / pf.mean())

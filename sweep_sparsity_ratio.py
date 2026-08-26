@@ -43,11 +43,11 @@ def emulate_bias_fit(f, n, p, eval_set, device, steps=4000):
     0..n-1 represented by identity, the rest output a constant offset.
     Fits the two scalars (a, c) under the cell's L4 objective."""
     torch.manual_seed(31337)
-    rep = torch.arange(n)
+    rep = torch.arange(min(n, f))  # n >= f: all features represented
     W_in = torch.zeros(n, f, device=device)
-    W_in[torch.arange(n), rep] = 1.0
+    W_in[rep, rep] = 1.0
     rep_mask = torch.zeros(f, n, device=device)
-    rep_mask[rep, torch.arange(n)] = 1.0
+    rep_mask[rep, rep] = 1.0
     off_mask = torch.ones(f, n, device=device)
     off_mask[rep] = 0.0
 

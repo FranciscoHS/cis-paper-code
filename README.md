@@ -16,7 +16,7 @@ number in the paper.
 | Fig 5 | `swap.png` | schematic (no script); the 100% swap statistic comes from `swap_test.py` |
 | Fig 6 | `mechanism.png` | hand-drawn schematic (no script) |
 | Fig 7 | `synthetic_codes.png` | `python plot_K_sweep.py --noswap-data data/sweep_K_codes_noswap.json --out figures/synthetic_codes.png` |
-| Fig 8 | `sweep_count.png` | `python plot_sweep_count.py --linear-ref data/linear_ref.json` |
+| Fig 8 | `sweep_count.png` | `python plot_sweep_count.py --ref data/linear_ref.json --surrogate data/affine_surrogate.npz` |
 | App. (attenuation) | `io_response.png` | `python plot_io_response.py` |
 | App. (interference) | `interference.png` | `python interference_curve.py` |
 
@@ -41,9 +41,20 @@ data files, with a matching `--out`.
 - **Computed-features count (§4.4)** — `plot_sweep_count.py` implements the
   thresholded-count criterion over the `(p, N)` sweep
   (`data/sweep_sparsity_ratio.npz`, produced by `sweep_sparsity_ratio.py`).
-  The zero-computation reference is the stronger of the best constant
-  predictor (closed form in the script) and the best width-matched linear
-  map, fit per cell by `fit_linear_ref.py` → `data/linear_ref.json`.
+  The zero-computation reference is the strongest of three terms: the best
+  constant predictor (closed form in the script), the best width-realizable
+  (rank-⌊N/2⌋, bias-free) linear map, fit per cell by `fit_linear_ref.py` →
+  `data/linear_ref.json`, and the affine part of each trained network's own
+  input–output function, computed per seed by `compute_affine_surrogate.py`
+  → `data/affine_surrogate.npz`.
+- **Dense-regime affine emulation (App.)** — `fit_affine_ref.py` fits the
+  general rank-min(N,F)+offset affine family per cell
+  (`data/affine_ref.json`, MSE variant `data/affine_ref_mse.json`,
+  rank/offset ablations `data/affine_variants.json`); it backs the appendix
+  claims that dense networks emulate affine maps and that this family is
+  stronger than anything width-realizable in the mid-sparsity band.
+- **Squared-error re-scoring (App.)** — `mse_ref_check.py` plus the MSE
+  outputs of the scripts above.
 
 ## Experiments / training
 
@@ -68,9 +79,15 @@ data files, with a matching `--out`.
 - `ablation_pinv_embedding.py` — transpose vs pseudoinverse unembedding
   (Appendix).
 - `sweep_sparsity_ratio.py` — train the `(p, N)` sweep grid behind Fig 8
-  (5 seeds per cell) and dump per-feature L⁴ losses.
+  (117 cells: p from 0.005 to 1, N from 200 to 20, 5 seeds per cell) and
+  dump per-feature L⁴ losses.
 - `fit_linear_ref.py` — fit the best rank-⌊N/2⌋ linear map per sweep cell
-  under L⁴ (the linear half of the Fig 8 reference).
+  under L⁴ (the linear term of the Fig 8 reference).
+- `compute_affine_surrogate.py` — least-squares affinization of every trained
+  sweep network, scored per feature on the task (the affine-part term of the
+  Fig 8 reference).
+- `fit_affine_ref.py` — general affine fits per cell (appendix evidence; not
+  part of the criterion).
 - `sweep_scale_r2.py` — fixed-ratio scale sweep (`F = 2N`, `N` from 12 to
   200); `plot_sweep_scale_count.py` renders the count heatmap over it.
 

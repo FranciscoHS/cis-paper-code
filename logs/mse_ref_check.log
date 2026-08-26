@@ -1,0 +1,26 @@
+device: cuda
+best-constant MSE: 3.3083e-03
+linear-ref MSE: mean 2.9155e-03  CV 0.129
+reference = linear (2.9155e-03, linear is 1.13x stronger than constant)
+
+L4 (5 seeds): worst r per seed: [0.154 0.152 0.144 0.146 0.148]
+  theta=0.05: counts [100 100 100 100 100] mean 100.0
+  theta=0.1: counts [100 100 100 100 100] mean 100.0
+  theta=0.2: counts [0 0 0 2 0] mean 0.4
+  theta=0.24: counts [0 0 0 0 0] mean 0.0
+  theta=0.3: counts [0 0 0 0 0] mean 0.0
+  theta=0.4: counts [0 0 0 0 0] mean 0.0
+  theta=0.5: counts [0 0 0 0 0] mean 0.0
+  overall worst r: 0.144
+  vs constant-only, theta=0.1: [100 100 100 100 100], overall worst r: 0.245
+
+L2 naive (10 seeds): worst r per seed: [-0.16  -0.163 -0.164 -0.164 -0.155 -0.163 -0.163 -0.156 -0.154 -0.166]
+  theta=0.05: counts [50 50 50 50 50 50 50 50 50 50] mean 50.0
+  theta=0.1: counts [50 50 50 50 50 50 50 50 50 50] mean 50.0
+  theta=0.2: counts [50 50 50 50 50 50 50 50 50 50] mean 50.0
+  theta=0.24: counts [50 50 50 50 50 50 50 50 50 50] mean 50.0
+  theta=0.3: counts [50 50 50 50 50 50 50 50 50 50] mean 50.0
+  theta=0.4: counts [50 50 50 50 50 50 50 50 50 50] mean 50.0
+  theta=0.5: counts [50 50 50 50 50 50 50 50 50 50] mean 50.0
+  overall worst r: -0.166
+  vs constant-only, theta=0.1: [50 50 50 50 50 50 50 50 50 50], overall worst r: -0.028
