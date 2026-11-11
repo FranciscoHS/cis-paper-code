@@ -1,0 +1,29 @@
+device mps
+=== p=0.08 N=50 ===
+  exp=4.0  step  20000/100000  L4.0 = 4.7372e-04
+  exp=4.0  step  40000/100000  L4.0 = 4.6902e-04
+  exp=4.0  step  60000/100000  L4.0 = 4.6489e-04
+  exp=4.0  step  80000/100000  L4.0 = 4.6421e-04
+  exp=4.0  step 100000/100000  L4.0 = 4.5903e-04
+saved weights/rebuttal/cell_F100_N50_p0.08_L4_10seeds_100000steps.pt (16.0 min)
+=== p=0.02 N=25 ===
+  exp=4.0  step  20000/100000  L4.0 = 1.7411e-04
+  exp=4.0  step  40000/100000  L4.0 = 1.7228e-04
+  exp=4.0  step  60000/100000  L4.0 = 1.7055e-04
+  exp=4.0  step  80000/100000  L4.0 = 1.6956e-04
+  exp=4.0  step 100000/100000  L4.0 = 1.6879e-04
+saved weights/rebuttal/cell_F100_N25_p0.02_L4_10seeds_100000steps.pt (9.5 min)
+=== p=0.005 N=50 ===
+  exp=4.0  step  20000/100000  L4.0 = 5.0791e-06
+  exp=4.0  step  40000/100000  L4.0 = 4.9775e-06
+  exp=4.0  step  60000/100000  L4.0 = 5.0330e-06
+  exp=4.0  step  80000/100000  L4.0 = 4.9329e-06
+  exp=4.0  step 100000/100000  L4.0 = 4.9242e-06
+saved weights/rebuttal/cell_F100_N50_p0.005_L4_10seeds_100000steps.pt (10.1 min)
+=== p=0.32 N=50 ===
+  exp=4.0  step  20000/100000  L4.0 = 4.5619e-03
+  exp=4.0  step  40000/100000  L4.0 = 4.5287e-03
+  exp=4.0  step  60000/100000  L4.0 = 4.5247e-03
+  exp=4.0  step  80000/100000  L4.0 = 4.5049e-03
+  exp=4.0  step 100000/100000  L4.0 = 4.4987e-03
+saved weights/rebuttal/cell_F100_N50_p0.32_L4_10seeds_100000steps.pt (10.2 min)

@@ -119,3 +119,18 @@ the linear-reference fits (`data/linear_ref.json`), and the scale sweep
 retraining. `logs/` holds the raw run logs from the training machines
 (tied-pinv seeds, ansatz fits, biregular value variation, threshold sweep,
 linear-reference and scale-sweep runs).
+
+## Mechanism across operating points and model sizes (Appendix G)
+
+- `rebuttal/train_cells.py` — retrain sweep cells with 10 seeds, same recipe
+  as the headline model (`p=0.08, N=50`; `p=0.02, N=25`; `p=0.005, N=50`;
+  `p=0.32, N=50`), and an axis-aligned `F=1000, N=500` model
+  (`--cells 0.02:500 --f 1000 --seeds 3`) → `weights/rebuttal/`.
+- `rebuttal/mechanism_checks.py` — codeword statistics, swap test and null,
+  decoder–pseudoinverse cosine, pseudoinverse-swap and 3-scalar ansatz ratios,
+  baselines → `data/rebuttal_mechanism_checks.json`.
+- `rebuttal/swap_thresholded.py` — swap test with codewords defined as encoder
+  entries above 0.05 (the paper's codeword definition) →
+  `data/rebuttal_swap_thresholded.json`. At the headline operating point this
+  matches `swap_test.py`; elsewhere small positive off-code entries make the
+  `>0` definition unreliable.

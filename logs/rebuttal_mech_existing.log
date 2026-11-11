@@ -1,0 +1,30 @@
+
+##### main: S=10 N=50 F=100 p=0.02 embed=None residual=False
+  on +0.341±0.059  off -0.017±0.006  K 5.44 [4,10]  deg 10.87 [9,14]  ambiguous 0.600%
+  swap 0.9997 (min 0.9987, pairs 2546-3528)  null 0.0101
+  decoder-pinv cosine 0.9962
+  trained L4 3.576e-05  CV 0.031  naive/trained 28.0x
+  emulate-bias/trained 25.6x
+  pinv-swap 1.143x  ansatz 1.133±0.010x
+
+##### F1000_N500_d500: S=1 N=500 F=1000 p=0.02 embed=(1000, 500) residual=False
+  on +0.121±0.105  off -0.007±0.023  K 39.06 [13,65]  deg 78.11 [61,98]  ambiguous 19.197%
+  swap 0.1839 (min 0.1839, pairs 15296-15296)  null 0.0008
+  decoder-pinv cosine 0.9886
+  trained L4 7.004e-05  CV 0.074  naive/trained 14.3x
+  pinv-swap 1.075x  ansatz 1.306±0.000x
+
+##### F100_N50_d50: S=1 N=50 F=100 p=0.02 embed=(100, 50) residual=False
+  on +0.234±0.160  off -0.045±0.040  K 11.30 [5,24]  deg 22.60 [16,26]  ambiguous 14.340%
+  swap 0.5390 (min 0.5390, pairs 564-564)  null 0.0110
+  decoder-pinv cosine 0.9859
+  trained L4 6.813e-05  CV 0.197  naive/trained 14.7x
+  pinv-swap 1.252x  ansatz 1.296±0.000x
+
+##### residual_d1000: S=10 N=50 F=100 p=0.02 embed=(100, 1000) residual=True
+  on +0.249±0.157  off -0.014±0.019  K 9.37 [4,14]  deg 18.74 [13,25]  ambiguous 12.980%
+  swap 0.4577 (min 0.4355, pairs 1328-1570)  null 0.0095
+  decoder-pinv cosine 0.9899
+  trained L4 2.197e-05  CV 0.059  naive/trained 45.5x
+  (residual model: ansatz and pinv-swap ratios skipped)
+saved -> data/rebuttal_mechanism_checks.json

@@ -1,0 +1,9 @@
+
+##### main: S=10 N=50 F=100 p=0.02 embed=None residual=False
+  on +0.341±0.059  off -0.017±0.006  K 5.44 [4,10]  deg 10.87 [9,14]  ambiguous 0.600%
+  swap 0.9997 (min 0.9987, pairs 2546-3528)  null 0.0101
+  decoder-pinv cosine 0.9962
+  trained L4 3.576e-05  CV 0.031  naive/trained 28.0x
+  emulate-bias/trained 25.6x
+  pinv-swap 1.143x  ansatz 1.133±0.010x
+saved -> data/rebuttal_mechanism_checks.json
